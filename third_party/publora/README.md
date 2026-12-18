@@ -2,7 +2,16 @@
 
 Cursor plugin that connects agents to [Publora](https://publora.com) through Publora's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Publora lets the agent draft, schedule and publish social media posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram. Users connect their Publora account without an API key. There is a free plan.
+Publora lets the agent draft, schedule and publish social media posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram. Users connect their Publora account without an API key.
+
+Examples:
+
+- Publish one video as an Instagram Reel, a TikTok and a YouTube Short.
+- Post the same update to several Facebook Pages at once. Each Page is connected separately.
+- Schedule a week of posts in one chat.
+- Run client workspaces with approvals. This needs the Agency plan, which Publora turns on by request.
+
+The free Starter plan includes MCP access with 3 connected accounts and 15 posts a month. Publishing to X needs a paid plan.
 
 ## Install
 
